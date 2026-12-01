@@ -13,8 +13,8 @@
 <li><b>Yıllık:</b> ilk yıl 1.320 TL (ayda 110 TL); sonraki her yıl 1.690 TL.</li></ul>
 <small>Fiyatlara KDV dahildir. İndirim yalnızca ilk dönemde geçerlidir; abonelik Google Play'den otomatik yenilenir ve istediğin zaman iptal edilebilir.</small>
 <a class="dugme" id="ac" href="#">YKS Üssü'nde aç</a>
-<a class="dugme ikinci" href="https://play.google.com/store/apps/details?id=com.yksussu.app">Uygulamayı indir</a>
-<small>Uygulamayı yeni indirdiysen kurulumdan sonra bu sayfaya dönüp "YKS Üssü'nde aç" düğmesine bir kez daha dokun.</small></div></main>
+<a class="dugme ikinci" id="indir" href="https://play.google.com/store/apps/details?id=com.yksussu.app">Uygulamayı indir</a>
+<small id="not">Uygulamayı yeni indirdiysen kurulumdan sonra bu sayfaya dönüp "YKS Üssü'nde aç" düğmesine bir kez daha dokun.</small></div></main>
 <script>
 const k = (new URLSearchParams(location.search).get('k') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 10);
 const a = document.getElementById('ac');
@@ -22,4 +22,9 @@ if (k.length === 10) {
   a.href = 'intent://davet/' + k + '#Intent;scheme=yksussu;package=com.yksussu.app;S.browser_fallback_url=' + encodeURIComponent('https://play.google.com/store/apps/details?id=com.yksussu.app') + ';end';
   if (/Android/i.test(navigator.userAgent)) setTimeout(() => { location.href = a.href; }, 300);
 } else { a.style.display = 'none'; document.querySelector('h1').textContent = 'Davet bağlantısı eksik'; }
+if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+  a.style.display = 'none';
+  document.getElementById('indir').href = 'https://apps.apple.com/tr/app/id6836261374';
+  document.getElementById('not').textContent = 'Davet indirimi şimdilik yalnızca Android (Google Play) aboneliklerinde geçerli. iPhone için uygulamayı App Store'dan ücretsiz indirebilirsin.';
+}
 </script></body></html>
