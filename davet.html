@@ -6,12 +6,12 @@
 .dugme{display:block;text-align:center;background:#1E2A78;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:700;margin:10px 0}.ikinci{background:#fff;color:#1E2A78;border:2px solid #1E2A78}small{color:#5B6275}</style></head>
 <body><main><div class="logo">YKS<sup>Üssü</sup></div>
 <div class="kart"><h1 style="font-size:22px;margin:0 0 8px">Bir arkadaşın seni davet etti</h1>
-<p>Bu bağlantı <b>tek kullanımlıktır</b>. Uygulamada açtığında Premium'u indirimli fiyatla alırsın:</p>
+<p>Bu bağlantı <b>tek kullanımlıktır</b>. Türkiye için Premium fiyatları:</p>
 <ul style="margin:0 0 10px;padding-left:20px">
-<li><b>Aylık:</b> yalnızca ilk ay %50 indirim, ilk ay 100 TL; ikinci aydan itibaren her ay 200 TL.</li>
-<li><b>6 aylık:</b> ilk 6 ay 750 TL (ayda 125 TL); sonraki her 6 ay 990 TL.</li>
-<li><b>Yıllık:</b> ilk yıl 1.320 TL (ayda 110 TL); sonraki her yıl 1.690 TL.</li></ul>
-<small>Fiyatlara KDV dahildir. İndirim yalnızca ilk dönemde geçerlidir; abonelik Google Play'den otomatik yenilenir ve istediğin zaman iptal edilebilir.</small>
+<li><b>Aylık:</b> ilk ay 49,99 TL; ikinci aydan itibaren her ay 99,99 TL.</li>
+<li><b>6 aylık:</b> 499,99 TL.</li>
+<li><b>Yıllık:</b> 849,99 TL.</li></ul>
+<small>Fiyatlara KDV dahildir. İlk ay indirimi yalnızca aylık planda ve ilk abonelikte geçerlidir. Abonelik mağazan (Google Play ya da App Store) üzerinden otomatik yenilenir, istediğin zaman iptal edebilirsin.</small>
 <a class="dugme" id="ac" href="#">YKS Üssü'nde aç</a>
 <a class="dugme ikinci" id="indir" href="https://play.google.com/store/apps/details?id=com.yksussu.app">Uygulamayı indir</a>
 <small id="not">Uygulamayı yeni indirdiysen kurulumdan sonra bu sayfaya dönüp "YKS Üssü'nde aç" düğmesine bir kez daha dokun.</small></div></main>
@@ -25,6 +25,6 @@ if (k.length === 10) {
 if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) {
   a.style.display = 'none';
   document.getElementById('indir').href = 'https://apps.apple.com/tr/app/id6836261374';
-  document.getElementById('not').textContent = 'Davet indirimi şimdilik yalnızca Android (Google Play) aboneliklerinde geçerli. iPhone için uygulamayı App Store'dan ücretsiz indirebilirsin.';
+  document.getElementById('not').textContent = "Davet bağlantısı şimdilik yalnızca Android'de açılıyor. iPhone'da ilk ay fiyatı aynıdır; uygulamayı App Store'dan ücretsiz indirebilirsin.";
 }
 </script></body></html>
